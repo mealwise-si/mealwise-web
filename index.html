@@ -11,10 +11,9 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0B0C0A">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='16' fill='%23FF7A1A'/><text x='32' y='44' font-family='Arial' font-weight='900' font-size='34' text-anchor='middle' fill='%230B0C0A'>m</text></svg>">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="preload" href="/fonts/inter-tight-latin.woff2" as="font" type="font/woff2" crossorigin>
 <style>
+@font-face{font-family:"Inter Tight";src:url(/fonts/inter-tight-latin.woff2) format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
 :root{
   --ink:#0B0C0A; --ink-2:#15170F; --card:#1A1C17; --line:#2A2D25;
   --paper:#F4F1EA; --paper-2:#E9E4D8; --muted:#8A8D84;
@@ -274,7 +273,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
       <details><summary>Is it iPhone only?</summary><p>Yes, we're starting with iPhone. Android is on our list.</p></details>
       <details><summary>How accurate is the photo scan?</summary><p>It identifies the dish and estimates the portion. Where a dish is in our catalogue it uses our nutrition data, and you can always adjust the portion before you log it.</p></details>
       <details><summary>Does it work for vegetarians and vegans?</summary><p>Yes. Pick your diet (vegan, vegetarian, eggetarian, pescatarian or everything) and suggestions only show dishes that fit it, without your allergens or dislikes.</p></details>
-      <details><summary>How do I sign in?</summary><p>With your phone number, Apple or Google. You can delete your account and data from inside the app at any time.</p></details>
+      <details><summary>How do I sign in?</summary><p>With your phone number or Apple. You can delete your account and data from inside the app at any time.</p></details>
     </div>
   </div>
 </section>
